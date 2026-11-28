@@ -1,0 +1,22 @@
+# dependências e binários (recriados por tools/instalar.sh)
+node_modules/
+tools/home/
+tools/node/
+tools/ffmpeg/
+tools/yt-dlp
+tools/dl/
+.claude/
+skills-lock.json
+# efeitos sonoros (copiados das skills por tools/instalar.sh)
+projetos/*/assets/sfx/*.mp3
+# conteúdo pessoal ou de terceiros
+tools/cookies.txt
+.env*
+videos/
+testes/
+entrada/*
+exemplos/*
+!entrada/.gitkeep
+!exemplos/.gitkeep
+# temporários
+.hyperframes/

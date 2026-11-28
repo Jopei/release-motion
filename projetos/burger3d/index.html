@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script type="importmap">{"imports":{"three":"./lib/three/three.module.js"}}</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0f2f22}
+#main{position:relative;width:1080px;height:1920px;overflow:hidden;color:#FFF3DC;background:radial-gradient(circle at 50% 56%,#2b7a55 0%,#17492f 42%,#0b2419 85%)}
+#gl{position:absolute;inset:0;width:1080px;height:1920px}
+.t{position:absolute;left:192px;width:696px;text-align:center}
+.big{font-family:"Archivo Black";text-transform:uppercase;letter-spacing:-.035em;line-height:.95}
+.it{font-family:"Playfair Display";font-style:italic;font-weight:700}
+.w{display:inline-block}.y{color:#FFB81C}
+.lab{position:absolute;left:0;top:0;opacity:0}
+.lab b{display:block;position:absolute;left:0;bottom:8px;font-family:"Outfit";font-weight:700;font-size:38px;letter-spacing:.06em;white-space:nowrap}
+.lab i{position:absolute;left:0;top:0;height:3px;background:#FFB81C;transform-origin:0 50%}
+</style></head>
+<body><div id="main" data-composition-id="main" data-start="0" data-duration="11" data-width="1080" data-height="1920">
+<canvas id="gl" width="1080" height="1920"></canvas>
+<div id="t1" class="t" style="top:320px"><div class="big" style="font-size:118px"><span class="w a1">camada</span></div><div class="it a2" style="font-size:78px;margin:2px 0 8px">por</div><div class="big y" style="font-size:118px"><span class="w a3">camada</span></div></div>
+<div id="t2" class="t" style="top:310px"><span class="big b1 w" style="font-size:150px;color:#FFB81C;margin-right:22px">6</span> <span class="it b1 w" style="font-size:84px">camadas</span></div>
+<div id="t3" class="t" style="top:330px"><div class="big" style="font-size:140px"><span class="w c1">comida</span></div><div class="it y" style="font-size:104px;margin-top:8px"><span class="w c2">em</span> <span class="w c2">3D.</span></div></div>
+<div class="lab" id="lab0" data-i="0"><b>PÃO</b><i></i></div><div class="lab" id="lab1" data-i="1"><b>ALFACE</b><i></i></div><div class="lab" id="lab2" data-i="2"><b>CARNE</b><i></i></div><div class="lab" id="lab3" data-i="3"><b>QUEIJO</b><i></i></div><div class="lab" id="lab4" data-i="4"><b>TOMATE</b><i></i></div><div class="lab" id="lab5" data-i="5"><b>PÃO</b><i></i></div>
+<audio id="sfx0" src="assets/sfx/pop.mp3" data-start="0.41" data-duration="0.72" data-volume="0.375" data-track-index="10"></audio>
+<audio id="sfx1" src="assets/sfx/click-soft.mp3" data-start="0.88" data-duration="0.36" data-volume="0.675" data-track-index="11"></audio>
+<audio id="sfx2" src="assets/sfx/pop.mp3" data-start="1.25" data-duration="0.72" data-volume="0.375" data-track-index="12"></audio>
+<audio id="sfx3" src="assets/sfx/click-soft.mp3" data-start="1.72" data-duration="0.36" data-volume="0.675" data-track-index="13"></audio>
+<audio id="sfx4" src="assets/sfx/pop.mp3" data-start="2.09" data-duration="0.72" data-volume="0.375" data-track-index="10"></audio>
+<audio id="sfx5" src="assets/sfx/whoosh.mp3" data-start="3.05" data-duration="0.57" data-volume="0.375" data-track-index="11"></audio>
+<audio id="sfx6" src="assets/sfx/click-soft.mp3" data-start="3.95" data-duration="0.36" data-volume="0.338" data-track-index="12"></audio>
+<audio id="sfx7" src="assets/sfx/click-soft.mp3" data-start="4.07" data-duration="0.36" data-volume="0.338" data-track-index="13"></audio>
+<audio id="sfx8" src="assets/sfx/click-soft.mp3" data-start="4.19" data-duration="0.36" data-volume="0.338" data-track-index="10"></audio>
+<audio id="sfx9" src="assets/sfx/click-soft.mp3" data-start="4.31" data-duration="0.36" data-volume="0.338" data-track-index="11"></audio>
+<audio id="sfx10" src="assets/sfx/click-soft.mp3" data-start="4.43" data-duration="0.36" data-volume="0.338" data-track-index="12"></audio>
+<audio id="sfx11" src="assets/sfx/click-soft.mp3" data-start="4.55" data-duration="0.36" data-volume="0.338" data-track-index="13"></audio>
+<audio id="sfx12" src="assets/sfx/whoosh-short.mp3" data-start="6.8" data-duration="0.57" data-volume="0.375" data-track-index="10"></audio>
+<audio id="sfx13" src="assets/sfx/impact-bass-1.mp3" data-start="7.12" data-duration="2.11" data-volume="0.488" data-track-index="11"></audio>
+</div>
+<script>
+window.__hf=window.__hf||{};window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady["cena"]=new Promise(r=>window.__cenaPronta=r);
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".a2",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.15},.5)
+ .fromTo(".a3",{opacity:0,y:-60,filter:"blur(12px)"},{opacity:1,y:0,filter:"blur(0px)",duration:.4,ease:"expo.out"},.8)
+ .to("#t1",{opacity:0,filter:"blur(12px)",duration:.22,ease:"power2.in"},3.0)
+ .fromTo(".b1",{opacity:0,filter:"blur(10px)",scale:1.3},{opacity:1,filter:"blur(0px)",scale:1,duration:.4,ease:"expo.out",stagger:.1},3.55)
+ .to("#t2",{opacity:0,filter:"blur(12px)",duration:.2,ease:"power2.in"},6.55)
+ .fromTo(".c1",{opacity:0,scale:1.5,filter:"blur(16px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:.45,ease:"expo.out"},7.2)
+ .fromTo(".c2",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:.2,stagger:.16},7.75);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script>
+<script type="module" src="./lib/cena.js"></script>
+</body></html>

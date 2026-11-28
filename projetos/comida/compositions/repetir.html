@@ -1,0 +1,48 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:#E8452C;color:#FFF3DC}
+svg.art{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.big{font-family:"Archivo Black";letter-spacing:-.035em;line-height:.95;text-transform:uppercase}
+.it{font-family:"Playfair Display";font-style:italic;font-weight:700;letter-spacing:-.01em}
+.w,.l{display:inline-block}
+.box{position:absolute;left:192px;width:696px;text-align:center}
+
+#r-t{top:320px}#r-e{font-size:92px;margin-bottom:6px}
+#r-pill{position:absolute;left:390px;width:300px;top:1140px;height:92px;border-radius:46px;background:#1F2A1C;overflow:hidden;font-family:"Outfit";font-weight:700;font-size:46px;line-height:92px;text-align:center}
+#r-roll div{height:92px}
+</style>
+<div id="root" data-composition-id="repetir" data-width="1080" data-height="1920">
+<div id="r-t" class="box"><div id="r-e" class="it">é</div><div id="r-w" class="big" style="font-size:128px">repetir</div></div>
+<svg class="art" viewBox="-90 0 1080 1920" fill="none"><g id="r-st"><g fill="#c9351f"><rect x="-90" y="1330" width="90" height="620"/><rect x="90" y="1330" width="90" height="620"/><rect x="270" y="1330" width="90" height="620"/><rect x="450" y="1330" width="90" height="620"/><rect x="630" y="1330" width="90" height="620"/><rect x="810" y="1330" width="90" height="620"/></g><rect x="-90" y="1330" width="1080" height="16" fill="#FFF3DC"/></g>
+<g id="r-fork" fill="#FFF3DC"><rect x="142" y="730" width="12" height="110" rx="6"/><rect x="164" y="730" width="12" height="110" rx="6"/><rect x="186" y="730" width="12" height="110" rx="6"/><path d="M142 820h56v20a28 28 0 0 1-56 0z"/><rect x="159" y="850" width="22" height="270" rx="11"/></g>
+<g id="r-spoon" fill="#FFF3DC"><ellipse cx="735" cy="790" rx="38" ry="60"/><rect x="724" y="830" width="22" height="290" rx="11"/></g>
+<g id="r-plate"><circle cx="450" cy="922" r="215" fill="#a32a17" opacity=".5"/><circle cx="450" cy="910" r="215" fill="#FFF3DC"/><circle cx="450" cy="910" r="165" fill="#f3e2c0"/>
+<circle id="r-food" cx="450" cy="910" r="70" stroke="#FFB81C" stroke-width="140" pathLength="1000" stroke-dasharray="1000 1000" transform="rotate(-90 450 910)"/></g>
+<circle id="r-flood" cx="450" cy="910" r="165" fill="#FFF3DC" opacity="0"/></svg>
+<div id="r-pill"><div id="r-roll"><div>1º prato</div><div>2º prato</div><div>3º prato</div></div></div>
+</div>
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});
+
+tl.fromTo("#r-st",{y:640},{y:0,duration:.6,ease:"expo.out"},.05)
+ .fromTo("#r-plate",{scale:.2,svgOrigin:"450 910",rotation:-60},{scale:1,rotation:0,duration:.6,ease:"expo.out"},0)
+ .fromTo("#r-fork",{x:-260},{x:0,duration:.55,ease:"expo.out"},.12)
+ .fromTo("#r-spoon",{x:420},{x:0,duration:.55,ease:"expo.out"},.18)
+ .fromTo("#r-e",{opacity:0,filter:"blur(6px)"},{opacity:1,filter:"blur(0px)",duration:.15},.2)
+ .fromTo("#r-w",{opacity:0,x:-120,filter:"blur(14px)"},{opacity:1,x:0,filter:"blur(0px)",duration:.4,ease:"expo.out"},.3)
+ .fromTo("#r-pill",{opacity:0,y:60},{opacity:1,y:0,duration:.4,ease:"back.out(1.4)"},.4)
+ .fromTo("#r-food",{strokeDashoffset:0},{strokeDashoffset:1000,duration:.4,ease:"power2.inOut"},.65)
+ .set("#r-food",{strokeDashoffset:-1000},1.05).to("#r-food",{strokeDashoffset:0,duration:.2,ease:"power3.out"},1.06)
+ .fromTo("#r-roll",{y:0},{y:-92,duration:.25,ease:"power3.out"},1.06)
+ .to("#r-food",{strokeDashoffset:1000,duration:.3,ease:"power2.inOut"},1.3)
+ .set("#r-food",{strokeDashoffset:-1000},1.6).to("#r-food",{strokeDashoffset:0,duration:.2,ease:"power3.out"},1.61)
+ .to("#r-roll",{y:-184,duration:.25,ease:"power3.out"},1.61)
+ .to("#r-food",{strokeDashoffset:1000,duration:.3,ease:"power2.inOut"},1.9)
+ .to("#r-e,#r-w,#r-pill",{opacity:0,filter:"blur(10px)",duration:.2,ease:"power2.in"},2.2)
+ .set("#r-flood",{opacity:1},2.2).fromTo("#r-flood",{scale:1,svgOrigin:"450 910"},{scale:10,duration:.4,ease:"power3.in"},2.2);
+
+window.__timelines["repetir"]=tl;
+})();
+</script>
+</template>
