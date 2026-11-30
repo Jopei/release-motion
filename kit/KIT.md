@@ -1,7 +1,7 @@
-# Kit de motion (v2, 4 referências)
+# Kit de motion (v3, 8 referências)
 
 As referências servem para estilo, ritmo e técnica. Marca, textos, personagens e cenas de cada vídeo são sempre próprios.
-Análise feita só pelas imagens (2 a 5 quadros por segundo). O áudio ainda não foi analisado. Cores e fontes são aproximações.
+Análise pelas imagens (2 a 5 quadros por segundo); em R5 a R8 também pela transcrição da locução. Cores e fontes são aproximações.
 
 ## Referências
 
@@ -11,6 +11,12 @@ Análise feita só pelas imagens (2 a 5 quadros por segundo). O áudio ainda nã
 | R2 | instagram.com/p/DgPCqHIh162 | 35s | horizontal, filmado da tela | A: Produto/UI |
 | R3 | instagram.com/p/DfCs7OyCasp | 10s | 3 peças verticais numa vitrine | B: Editorial/colagem |
 | R4 | instagram.com/p/DgOclFGuGMc | 35s | horizontal, filmado da tela | A2: Produto/UI vibrante |
+| R5 | instagram.com/p/DgLqNHkSajG | 26s | horizontal, filmado da tela, locução mínima + música | C: Cinema escuro com luz |
+| R6 | instagram.com/eujeanlino/reel/DgGaK7Myj1I | 34s | horizontal, filmado da tela, com locução | D: Fintech com mascotes |
+| R7 | instagram.com/eujeanlino/reel/Df-xfodydB1 | 43s | painel vertical, filmado da tela, com locução | A3: App vitrine |
+| R8 | instagram.com/eujeanlino/reel/Df8G1ueSyEQ | 26s | horizontal, filmado da tela, com locução | E: Escuro neon |
+
+**O que R5 a R8 têm em comum:** o motion roda num monitor filmado (o vídeo final é o monitor na mesa); locução curta, frases de 3 a 6 palavras, tom de conversa; a palavra falada aparece na tela no mesmo instante; fim com "Comente PALAVRA" + cartão de seguir clicado pelo cursor. As marcas que aparecem (Amazon, McDonald's, Spotify, app fictício) são de terceiros e nunca entram nos nossos vídeos.
 
 ## Estilo A: Produto/UI (R1, R2)
 
@@ -46,6 +52,17 @@ Análise feita só pelas imagens (2 a 5 quadros por segundo). O áudio ainda nã
 | A20 veículo | personagem vetorial em via rolando, acelera e sai com rastro | R4 |
 | A21 varredura | painel de cor atravessa a tela e troca o fundo | R4 |
 
+| A22 tela-app | painel vertical com cantos arredondados ocupa o centro; troca de tela por deslize, desfoque ou cor chapada | R7 |
+| A23 cardápio | grade de itens com foto e botão "+"; um item é tocado e cresce até virar a tela | R7 |
+| A24 personalizar | lista de opções com bolinha colorida; o cursor marca uma, botão "salvar" confirma | R7 |
+| A25 leque-de-cards | 2 ou 3 cartões com foto saem em leque, um é escolhido e vem para frente | R7 |
+| A26 pontos | anel de progresso enche enquanto o número sobe; o prêmio aparece dentro do anel | R7 |
+| A27 avaliação | estrelas acendem uma a uma, chips marcados, texto digitado, botão publicar | R7 |
+| A28 foto-com-título | foto do produto em tela cheia com título grande no topo, palavra final em cor de destaque | R7 |
+
+**Variação A3, app vitrine (R7):** cor chapada forte da marca alternando com branco; fotos reais do produto recortadas; título em duas linhas com a 2ª palavra em destaque ("Do seu / **jeito.**"); cursor visível clicando; cada cena é uma tela do app.
+**Roteiro R7:** momento do dia > o pedido de sempre > personalizar > pedir antes > retirar > ofertas > pontos > recompensa > alívio no dia > slogan e logo > chamada.
+
 **Variação A2, vibrante (R4):** fundo na cor forte da marca alternando com off-white; sans arredondada extra-bold (sugestão livre: Baloo 2, Fredoka); tamanhos bem contrastados na mesma frase; adornos (raios, interrogações); tom de humor.
 
 **Roteiro R4:** situação do dia a dia > conflito > abre o app > dúvida > prova social > oferta > acompanhamento > resolução > slogan e logo.
@@ -78,12 +95,82 @@ Análise feita só pelas imagens (2 a 5 quadros por segundo). O áudio ainda nã
 
 **Ritmo:** cena nova a cada ~2,5s, sempre com movimento lento de fundo (nada fica parado).
 
-## Regras de movimento (A e B)
+## Estilo C: Cinema escuro com luz (R5)
+
+**Visual**
+- Fundo quase preto com halo quente no centro; tudo que importa emite luz (laranja-âmbar).
+- Pouco texto: só no fim. A história é contada por objetos e luz; a locução é mínima (poucas frases) e a música conduz.
+- 3D simples (caixa, celular) com sombra e reflexo no chão escuro.
+
+**Blocos**
+| Bloco | O que faz |
+|---|---|
+| C1 logo-de-luz | um risco de luz corre na horizontal, faísca e deixa o logo escrito; brilho pulsa |
+| C2 objeto-com-aura | celular/produto surge do brilho com contorno incandescente |
+| C3 órbita-de-cards | miniaturas giram em volta do objeto e voltam para dentro dele |
+| C4 clarão-de-troca | a tela estoura em branco e a próxima cena nasce do clarão |
+| C5 mapa-neon | grade azul em perspectiva; um rastro de luz faz a rota até o destino |
+| C6 caixa-3d | caixa gira, e o risco de luz desenha o símbolo da marca na lateral |
+| C7 frase-sublinhada | frase curta em branco; um traço de luz passa por baixo e uma palavra muda de cor |
+| C8 fecho-halo | tela escura, linha de luz abre um halo suave com assinatura pequena no centro |
+
+**Ritmo:** cena a cada 2 a 3 s; trocas por clarão ou por desfoque; a música manda no corte.
+
+## Estilo D: Fintech com mascotes (R6)
+
+**Visual**
+- Azul royal chapado alternando com branco frio; sans arredondada (sugestão livre: Outfit, Nunito).
+- Mascotes: objetos com rostinho (haltere, TV, etiqueta de preço, ícone de app), olhos simples e bochecha rosada; reagem ao texto (dormem, ficam bravos).
+- A palavra-chave da frase ganha caixa azul atrás (marca-texto).
+- Números grandes são as estrelas: contam, rolam e trocam com desfoque vertical.
+
+**Blocos**
+| Bloco | O que faz |
+|---|---|
+| D1 contador-rolante | valor sobe dígito a dígito com desfoque vertical; selo "/mês" ou "/ano" entra depois |
+| D2 card-extrato | card branco cresce em linhas de gasto, total no topo vai somando |
+| D3 nuvem-de-meses | meses (JAN, FEV...) orbitam o número central |
+| D4 moedas | moedas caem uma a uma, cada uma com valor embaixo; depois entram num bolso |
+| D5 mascote-objeto | objeto com rosto entra com salto e muda de expressão na palavra-chave |
+| D6 marca-texto | caixa colorida varre atrás da palavra falada |
+| D7 calendário-passando | folhinha troca de mês enquanto o mascote dorme (Zz) |
+| D8 recibo-longo | lista de 12 meses rola e o total vira o valor do ano |
+| D9 cancelar | lista no celular; cada item some com tesoura e o total desce |
+| D10 logo-ícone | ícone entra, nome se escreve ao lado, slogan com marca-texto |
+
+**Roteiro R6:** dor em número ("você paga R$ X") > de onde vem (3 a 4 exemplos com mascote) > soma no ano > virada com o produto > demonstração (achar e cancelar) > dinheiro volta ao bolso > logo e slogan > chamada.
+
+## Estilo E: Escuro neon (R8)
+
+**Visual**
+- Fundo grafite com névoa verde no topo; uma única cor neon (verde) para tudo que é ação.
+- Listas com capas coloridas (padrões gráficos) em verde escuro; botões em pílula.
+- Texto grande com contorno neon brilhante que encolhe e vira frase normal.
+
+**Blocos**
+| Bloco | O que faz |
+|---|---|
+| E1 lista-rolando | lista desce rápido com desfoque de movimento e assenta |
+| E2 ponto-vira-botão | um ponto neon cresce, vira pílula e o texto se escreve dentro |
+| E3 ondas-de-toque | clique no botão abre anéis concêntricos que tomam a tela inteira |
+| E4 pílulas-de-grupo | avatares empilhados + contador + botões "Convidar" / "Sair" |
+| E5 neon-digitado | primeira palavra gigante com contorno neon e cursor; recua e completa a frase |
+| E6 toast | cartão desliza da lateral com nome e botão "+" |
+| E7 confirmação-partículas | "+" vira check com explosão de partículas e texto "adicionada" |
+| E8 logo-do-ponto | o símbolo cai como ponto, cresce e o nome se escreve ao lado |
+| E9 chamada-digitando | "Comente" + campo de comentário digitando a palavra + botão enviar; depois cartão "Me siga" com clique |
+
+**Roteiro R8:** situação conhecida > "esse é diferente" > nome do recurso > como funciona (2 ações) > confirmação > logo > chamada.
+
+## Regras de movimento (todos os estilos)
 - Entrada rápida com desaceleração longa; saída mais curta que a entrada.
 - Desfoque de movimento nos deslocamentos rápidos.
 - Um elemento da cena anterior continua na próxima, sempre que der.
 - Palavra na tela entra junto com a palavra falada.
 - Uma ideia por tela. Margem de segurança no topo e na base em 9:16.
+- Cursor visível quando a cena é "uso do app": ele anda, clica (encolhe e volta) e a interface responde.
+- Trocas mais usadas em R5 a R8: desfoque rápido, clarão, deslize lateral, objeto que cresce até virar a tela.
+- Chamada final em 2 tempos: "Comente PALAVRA" (pílula na cor da marca) e cartão "Me siga" com botão clicado.
 
 ## Dependências
 Antes de qualquer comando: `source tools/env.sh` (mantém tudo dentro de motion/).
@@ -109,7 +196,7 @@ Antes de qualquer comando: `source tools/env.sh` (mantém tudo dentro de motion/
 VOZ: caminho/do/audio.wav
 EXEMPLO: link, arquivo em exemplos/ ou "nenhum"
 USAR DO EXEMPLO: estilo | ritmo | transições | tipografia | tudo
-ESTILO: A (produto/UI) | B (editorial/colagem) | do exemplo
+ESTILO: A (produto/UI) | B (editorial) | C (cinema escuro) | D (fintech mascotes) | E (escuro neon) | do exemplo
 FORMATO: 9:16 | 16:9
 PRODUTO / TEMA:
 PÚBLICO:
@@ -121,6 +208,7 @@ OBSERVAÇÕES:
 ```
 
 ## Projetos de exemplo
+- Projetos de clientes ficam em `projetos/` só na máquina (fora do git). Técnicas já testadas neles: vinheta de logo com fator de tempo `K` (versão normal e rápida); trilha e efeitos sintetizados por script, sem arquivos de terceiros; um só script de cenas gerando 16:9 e 9:16; texto sincronizado com a voz palavra por palavra a partir da transcrição.
 - `projetos/comida`: vetor 2D, 5 cenas, transições em que um objeto vira o fundo. Render ~25 s.
 - `projetos/burger3d`: Three.js local (`lib/three`), objeto modelado em código (`lib/cena.js`), desenhado no evento `hf-seek`; rótulos presos ao 3D por projeção. Render ~2 min na CPU para 11 s.
 

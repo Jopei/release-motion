@@ -18,5 +18,9 @@ entrada/*
 exemplos/*
 !entrada/.gitkeep
 !exemplos/.gitkeep
+# projetos novos (clientes e trabalhos) ficam só na máquina; só os dois exemplos vão para o repositório
+projetos/*
+!projetos/comida/
+!projetos/burger3d/
 # temporários
 .hyperframes/

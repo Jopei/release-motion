@@ -2,7 +2,7 @@
 
 Estúdio de motion design operado pelo **Claude Code**: você manda a voz e o roteiro, o Claude cria as animações em código e entrega o MP4. Sem After Effects e sem editor de vídeo.
 
-**Versão 1.0.0** · 28/11/2026
+**Versão 1.1.0** · 29/11/2026 ([o que mudou](#novidades-na-110))
 
 | `projetos/comida` (2D, 14 s) | `projetos/burger3d` (3D, 11 s) |
 |---|---|
@@ -15,7 +15,11 @@ Estúdio de motion design operado pelo **Claude Code**: você manda a voz e o ro
 - [Do que é composto](docs/COMPOSICAO.md): peças, fluxo interno e limites.
 - [Kit de motion](kit/KIT.md): estilos, blocos de animação e modelo de pedido.
 
-## O que tem nesta primeira versão
+## Novidades na 1.1.0
+- Kit v3: 4 novas referências analisadas por imagem e transcrição, 3 estilos novos (C, D e E) e 34 blocos novos.
+- A pasta `projetos/` passa a ficar fora do repositório, exceto os exemplos `comida` e `burger3d`. Vídeos de clientes continuam só na máquina.
+
+## O que tem nesta versão
 
 **Produção de vídeo**
 - Animação em HTML, SVG e GSAP renderizada em MP4 com HyperFrames (1080x1920 ou 1920x1080, 30 fps).
@@ -27,7 +31,7 @@ Estúdio de motion design operado pelo **Claude Code**: você manda a voz e o ro
 - `tools/assistir.sh` recebe um link ou arquivo e gera quadros, folhas de contato, áudio e transcrição.
 
 **Kit de motion**
-- Dois estilos catalogados (produto/interface e editorial/colagem), com 31 blocos de animação descritos, regras de movimento e modelo de pedido.
+- Cinco estilos catalogados a partir de 8 vídeos de referência (produto/interface, editorial/colagem, cinema escuro com luz, fintech com mascotes e escuro neon), com 65 blocos de animação descritos, regras de movimento e modelo de pedido.
 
 **Exemplos prontos**
 - `comida`: vetor 2D, 5 cenas, transições em que um objeto vira o fundo da cena seguinte.
@@ -38,8 +42,8 @@ Estúdio de motion design operado pelo **Claude Code**: você manda a voz e o ro
 - Entrega automática na pasta de saída, sem sobrescrever arquivos.
 
 ### Ainda não tem
-- Vídeo completo sincronizado com locução: a transcrição foi testada, mas nenhum dos dois exemplos tem voz.
-- Trilha musical.
+- Exemplo público com locução: vídeos com voz já foram feitos, mas são de clientes e ficam fora do repositório.
+- Gerador de trilha reutilizável no repositório: hoje cada projeto sintetiza a própria trilha.
 - Blocos do kit como componentes reutilizáveis: estão descritos, e só parte deles foi programada nos exemplos.
 - Estilo editorial/colagem produzido na prática.
 - Render com placa de vídeo: hoje roda na CPU.

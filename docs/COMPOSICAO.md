@@ -40,7 +40,7 @@ Tudo roda na sua máquina, e a telemetria do HyperFrames fica desligada. O que s
 |---|---|---|
 | `kit/` | estilos, blocos, regras e fontes | sim |
 | `docs/` | esta documentação | sim |
-| `projetos/` | um projeto por vídeo | sim |
+| `projetos/` | um projeto por vídeo | só os exemplos `comida` e `burger3d` |
 | `tools/` | scripts | sim (binários não) |
 | `entrada/` | voz, logo, imagens | só a pasta vazia |
 | `exemplos/` | vídeos de referência enviados por você | só a pasta vazia |
